@@ -1,5 +1,5 @@
-# MySensyHome Wiki!!
-# Goals
-# Overview
+# MySensyHome
+SensyHome is simple 
+## Overview
 
 
